@@ -1,3 +1,4 @@
+<img width="1470" height="956" alt="Ekran Resmi 2026-12-08 19 55 31" src="https://github.com/user-attachments/assets/b1707ba4-9017-461b-9585-9ccdfb910164" />
 # YMH219-Translator
 
 C# Windows Forms kullanılarak geliştirilmiş, dış bir çeviri web servisine (MyMemory API) `HttpClient` ile asenkron olarak bağlanan, JSON yanıtını `System.Text.Json` ile çözümleyen ve çeviri geçmişini yöneten çok dilli sözlük ve çeviri uygulaması.
@@ -40,6 +41,8 @@ C# Windows Forms kullanılarak geliştirilmiş, dış bir çeviri web servisine 
 
 ### Çeviri ve Geçmiş Örneği
 <img width="1470" height="956" alt="Ekran Resmi 2026-12-08 19 55 05" src="https://github.com/user-attachments/assets/9f81c53f-6462-429f-a675-9180a9c5c2b0" />
+
+<img width="1470" height="956" alt="Ekran Resmi 2026-12-08 19 55 44" src="https://github.com/user-attachments/assets/8d8ceedb-7d8f-481e-86ff-6cc72f9215ee" />
 
 
 ### Çevrimdışı (Offline) Hata Yönetimi
